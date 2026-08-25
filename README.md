@@ -2,7 +2,6 @@
 Cube Controller is an interactive 3D web experiment that lets you control and manipulate a virtual cube using real-time hand gestures. Combining computer vision, gesture tracking, and 3D graphics, it transforms natural hand movements into dynamic digital interactions—bringing a futuristic, touch-free interface to life.
 # Hand Fluid Cube
 
-**Hand Fluid Cube** is an interactive 3D web experiment that transforms natural hand movements into a dynamic digital environment. The project combines **real-time hand tracking, gesture-based interaction, 3D graphics, and fluid visual simulation** to create a futuristic interface where the user's hands become the controller.
 
 Instead of relying on a mouse, keyboard, or touchscreen, the experience uses the webcam to observe hand movements and translate them into real-time interactions with a virtual fluid cube. As the user moves their hands, the digital environment responds dynamically, creating an immersive connection between physical movement and computer-generated visuals.
 
